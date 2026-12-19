@@ -1,0 +1,35 @@
+
+LOAN ELIGIBILITY POLICY
+
+1. Applicant must be at least 21 years old.
+2. Applicant must have a stable source of income.
+3. Salaried applicants should provide their latest three months of salary slips.
+4. Applicants must provide their latest six months of bank statements.
+5. Applicant must provide valid government-issued identity proof.
+6. Applicant must provide current residential address proof.
+7. Credit history must be reviewed before loan assessment.
+8. Existing financial obligations must be considered while calculating repayment capacity.
+
+
+DOCUMENTATION REQUIREMENTS
+
+1. Identity proof.
+2. Address proof.
+3. Salary slips for the latest three months.
+4. Bank statements for the latest six months.
+5. Employment details.
+
+
+RISK INDICATORS
+
+1. Irregular income.
+2. High existing debt obligations.
+3. Inconsistent information across submitted documents.
+4. Poor repayment history.
+5. Missing mandatory documentation.
+
+
+HUMAN OVERSIGHT
+
+1. The system must provide recommendations only.
+2. The final lending decision must always remain with an authorized loan officer.
